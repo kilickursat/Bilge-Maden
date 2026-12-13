@@ -1,0 +1,10 @@
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+*.env
+.env*
+__pycache__/
+*.log
+*.jsonl
+*.pem
