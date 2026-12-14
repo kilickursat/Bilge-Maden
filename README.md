@@ -1,10 +1,12 @@
 # Maden Atlası
 
-[**Tarayıcıda aç**](https://kilickursat.github.io/Bilge-Maden/) · [Model kurulum kılavuzu](https://kilickursat.github.io/Bilge-Maden/kilavuz.html) · [Bilge ile geliştirilmiştir](https://bilge.gov.tr/license)
+[**Tarayıcıda aç**](https://kilickursat.github.io/Bilge-Maden/) · [Hugging Face Space](https://huggingface.co/spaces/TUSTResearcher/Maden-Atlasi) · [Model kurulum kılavuzu](https://kilickursat.github.io/Bilge-Maden/kilavuz.html) · [Bilge ile geliştirilmiştir](https://bilge.gov.tr/license)
 
 **Maden Atlası**, Türkçe maden mühendisliği hesaplarını tarayıcıda adım adım gösteren bir uygulamadır. Sondaj, kaya mekaniği, cevher hazırlama ve açık ocak taşımacılığı için dört örnek içerir. Yerel hesaplar için hesap açmaya veya model indirmeye gerek yoktur.
 
 ![Maden Atlası tarayıcı uygulaması](docs/paylasim.png)
+
+[Pilot sonuçlarını inceleyin](https://huggingface.co/spaces/TUSTResearcher/Maden-Atlasi). Taban model ile LoRA adaptörünün aynı 16 sorudaki ilk değerlendirmesini karşılaştırabilir, toplu gözlemleri CSV olarak indirebilir ve karot boyunun verime etkisini grafik üzerinde görebilirsiniz.
 
 ## Nasıl kullanılır?
 
