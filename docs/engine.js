@@ -99,6 +99,9 @@ async function send(text){
     const c=result.choices[0];
     const answer=c.finish_reason==='length'?RETRY:guarded(c.text);
     if([VENT,NO_DOI,RETRY].includes(answer))return {answer,label:'Yanıt kontrolü'};
+    // A shown answer must not contradict its own arithmetic, its units or the question.
+    const flagged=numericCheck.check(text,answer);
+    if(flagged)return {answer:flagged,label:'Sayısal kontrol'};
     return {answer,label:withPilot?'WebGPU · Deneysel LoRA':'WebGPU · Taban'};
   }catch{return {answer:'Model yanıt üretemedi. Belleği kontrol edin veya modeli yeniden açın.',label:'WebGPU hatası'}}
 }
