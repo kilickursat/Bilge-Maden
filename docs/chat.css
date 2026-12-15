@@ -77,4 +77,6 @@ a{color:inherit;text-underline-offset:3px}
 .controls{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
 #gpu button:disabled{opacity:.55}
 #gpuStatus{padding:10px;background:#eef4ef;border-radius:8px;font-size:14px}
+#gpu details{margin:1em 0;font-size:14px}#gpu summary{cursor:pointer;font-weight:600}
+#gpu button.quiet{background:transparent;color:var(--pine);border:1px solid #9cb7ae}#gpu button.quiet:hover{background:var(--paper)}
 .sidefoot p a{display:inline-block}

@@ -169,7 +169,7 @@ function refreshStatus(){
   mode=remote?"Model cihazınızda açık":"WebGPU modeli yüklenmedi";
   document.querySelector(".warning").textContent=(remote?"Deneysel WebGPU · ":"")+"Sonuçları doğrulayın. Saha kararları için kullanmayın.";
   document.querySelector("#welcome h1").textContent=remote?"Maden Atlası’na ne sormak istersiniz?":"Bugün neyi hesaplayalım?";
-  document.querySelector("#welcome p").innerHTML=remote?'Sorunuzu yazın veya <button id="openInline">model ayarlarını görün</button>.':'Bir örneğin değerlerini değiştirin veya <button id="openInline">WebGPU modeli açın</button>.';
+  document.querySelector("#welcome p").innerHTML=remote?'Sorunuzu yazın veya <button id="openInline">model ayarlarını görün</button>.':'Bir örneğin değerlerini değiştirin veya <button id="openInline">Maden Atlası v1 dil modelini açın</button>.';
   $("openInline").onclick=openGPU;
 }
 examples=localExamples;
