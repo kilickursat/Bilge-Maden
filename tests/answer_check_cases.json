@@ -1,0 +1,1073 @@
+[
+ {
+  "id": "ok-local-core",
+  "question": "3 m ilerlemede 2,4 m karot alındı. Karot verimi nedir?",
+  "answer": "Karot verimi %80.\n\nGeri alınan karot boyunu ilerlemeye bölüyorum.\n2,4 m / 3 m × 100 = %80.\n\nRQD için ayrıca sağlam parça boyları ve kırık bilgileri gerekir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-local-ucs",
+  "question": "Çapı 60 mm olan numune 113,1 kN yükte kırıldı. Basınç dayanımı nedir?",
+  "answer": "Nominal tek eksenli basınç dayanımı yaklaşık 40 MPa.\n\nBaşlangıç kesiti π × (60 mm / 2)² ≈ 2830 mm².\nTepe yükü 113100 N. Yükü başlangıç kesitine böldüm. 1 N/mm² = 1 MPa.\n\nBu değer yalnızca deney numunesine aittir; kaya kütlesinin dayanımı değildir. Numunenin boy/çap oranı yaklaşık 2–3 olmalıdır. Boyut etkisi ve tek numune sınırlaması geçerlidir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-local-cu",
+  "question": "Kuru besleme 100 t/saat %2 Cu, konsantre 10 t/saat %15 Cu. Bakır kazanımı nedir?",
+  "answer": "Bakır kazanımı %75.\n\nBesleme 2 t Cu/saat, konsantre 1,5 t Cu/saat taşır. Kazanım için 1,5 / 2 oranını kullandım.\n\nKuru kütle verimi %10. Kararlı iki ürünlü devrede 90 t/saat atıkla 0,5 t Cu/saat çıkar; atık tenörü %0,556. Debilerin kuru katı olduğu varsayıldı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-local-truck",
+  "question": "Hedef 800 t/saat, yük 80 t, çevrim 36 dk. En az kaç kamyon gerekir?",
+  "answer": "Teorik alt sınır 6 kamyon.\n\nAraç başına kapasite 80 × 60 / 36 ≈ 133 t/saat. Ara değerleri yuvarlamadan hesapladım.\n5 araçla 667 t/saat, 6 araçla 800 t/saat elde edilir.\n\nBekleme ve arıza olmadığı, yükleme ve boşaltmanın hedefi karşılayabildiği varsayıldı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-conversions",
+  "question": "",
+  "answer": "100 kN = 100.000 N ve 1 MPa = 1 N/mm².",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-density",
+  "question": "",
+  "answer": "Yoğunluk 2,7 t/m³ ise 2,7 t/m³ × 1000 m³ = 2700 t eder.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-grade-average",
+  "question": "",
+  "answer": "Ortalama tenör (2 × 12 + 4 × 30) / 42 = 3,43 g/t olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-pi",
+  "question": "",
+  "answer": "π × 30² ≈ 2827 mm² ve π ≈ 3,14.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-thousands-ambiguous",
+  "question": "",
+  "answer": "2.500 t / 2 = 1250 t",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-english-decimals",
+  "question": "",
+  "answer": "113.1 kN / 2827.4 mm² = 40 MPa",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-manual-1000",
+  "question": "",
+  "answer": "113,1 kN × 1000 / 2827 mm² = 40 MPa",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-manual-60",
+  "question": "",
+  "answer": "Kapasite 80 t × 60 / 36 dk = 133 t/saat olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-chain-hundred",
+  "question": "",
+  "answer": "Kazanım = 1,5 / 2 = 0,75 × 100 = 75",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-time-by-hand",
+  "question": "",
+  "answer": "Çevrim 36 dk = 36 / 60 = 0,6 saat",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-rate-by-hand",
+  "question": "",
+  "answer": "800 t/saat = 800 / 60 = 13,3 t/dk",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-percent-suffix",
+  "question": "",
+  "answer": "0,8 x 100% = 80%",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-range-tilde",
+  "question": "",
+  "answer": "Dayanım = 30~40 MPa aralığındadır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-range-hyphen",
+  "question": "",
+  "answer": "Boy/çap oranı 2-3 olmalıdır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-density-shorthand",
+  "question": "",
+  "answer": "1 m³ = 2,7 t",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-markdown",
+  "question": "",
+  "answer": "**Sonuç:** 2,4 m / 3 m × 100 = **%80**",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-bullets",
+  "question": "",
+  "answer": "- 2,4 / 3 = 0,8\n- 0,8 × 100 = %80",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-latex",
+  "question": "",
+  "answer": "$\\frac{113100}{2827} \\approx 40$ MPa",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-element-symbol",
+  "question": "",
+  "answer": "Konsantre 10 t/saat × %15 = 1,5 t Cu/saat taşır; kazanım 1,5 t Cu/saat / 2 t Cu/saat = 0,75.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-space-grouping",
+  "question": "",
+  "answer": "σ = 113 100 N / 2827,4 mm² = 40 MPa",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-moisture",
+  "question": "",
+  "answer": "Atık çamurunun nemi kuru bazda %120 olarak ölçüldü.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-list",
+  "question": "",
+  "answer": "Kütle verimi %10, kazanım %75, zenginleştirme oranı %750.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-denied-next-sentence",
+  "question": "",
+  "answer": "Hesap karot verimini %120 veriyor. Bu mümkün değil; ölçümler hatalı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-apparent",
+  "question": "",
+  "answer": "Cu girişi 2,00 t/saat; çıkış 2,20 + 0,20 = 2,40 t/saat. Görünür kazanım %120; kayıtlar tutarsız.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-productivity",
+  "question": "",
+  "answer": "Verimlilik geçen yıla göre %120 arttı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-limit-statement",
+  "question": "",
+  "answer": "Karot verimi %100'ü aşamaz.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-steel",
+  "question": "",
+  "answer": "Kaya saplaması çeliğinin akma dayanımı 600 MPa civarındadır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-bolt-question",
+  "question": "Kaya saplamasının çekme dayanımı nedir?",
+  "answer": "Dayanımı yaklaşık 640 MPa'dır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-modulus",
+  "question": "",
+  "answer": "Granitin elastisite modülü yaklaşık 50000 MPa, tek eksenli basınç dayanımı 200 MPa civarındadır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-core-loss",
+  "question": "3 m ilerlemede 2,4 m karot alındı. Karot verimi nedir?",
+  "answer": "Karot verimi 0,8; kayıp %20.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-core-example",
+  "question": "3 m ilerlemede 2,4 m karot alındı. Karot verimi nedir?",
+  "answer": "Örneğin 10 m ilerlemede 9 m karot alınırsa verim %90 olur; sizin durumunuzda %80.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-core-rqd-question",
+  "question": "3 m ilerlemede 2,4 m karot alındı, RQD nedir?",
+  "answer": "RQD %50.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-ucs-length-and-diameter",
+  "question": "Boyu 120 mm, çapı 60 mm olan numune 113,1 kN yükte kırıldı. Tek eksenli basınç dayanımı nedir?",
+  "answer": "Dayanım yaklaşık 40 MPa.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-ucs-capli",
+  "question": "60 mm çaplı, 120 mm boylu numune 113,1 kN yükte kırıldı. Tek eksenli basınç dayanımı nedir?",
+  "answer": "Yaklaşık 40 MPa.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-cu-echoes-inputs",
+  "question": "Kuru besleme 100 t/saat %2 Cu, konsantre 10 t/saat %15 Cu. Bakır kazanımı nedir?",
+  "answer": "Besleme %2 Cu ve konsantre %15 Cu ile kazanım %75 olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-truck-rounding",
+  "question": "Hedef 800 t/saat, yük 80 t, çevrim 36 dk. En az kaç kamyon gerekir?",
+  "answer": "800 / 133,3 = 6,0; yukarı yuvarlayınca 6 kamyon gerekir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-truck-availability",
+  "question": "Hedef 800 t/saat, yük 80 t, çevrim 36 dk, kullanılabilirlik %85. Kaç kamyon gerekir?",
+  "answer": "7 kamyon.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-no-numbers",
+  "question": "3 m ilerlemede 2,4 m karot alındı. Karot verimi nedir?",
+  "answer": "Karot verimi, geri alınan karot boyunun ilerlemeye oranıdır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r4-core",
+  "question": "3 m ilerlemede 2,4 m karot alındı. Karot verimi nedir?",
+  "answer": "Karot verimi %75 olur.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki karot verimi verilen ölçülerle tutmuyor. Verilen değerlerle karot verimi %80 olur (2,4 m / 3 m × 100). Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r4-core-english",
+  "question": "A 3 m core run recovered 2.4 m of core. What is the core recovery?",
+  "answer": "Karot verimi %70.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki karot verimi verilen ölçülerle tutmuyor. Verilen değerlerle karot verimi %80 olur (2,4 m / 3 m × 100). Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r4-ucs",
+  "question": "Çapı 60 mm olan numune 113,1 kN yükte kırıldı. Basınç dayanımı nedir?",
+  "answer": "Basınç dayanımı yaklaşık 4 MPa olur.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki dayanım değeri verilen ölçülerle tutmuyor. Verilen değerlerle nominal tek eksenli basınç dayanımı yaklaşık 40 MPa olur (yük / başlangıç kesit alanı; 1 N/mm² = 1 MPa). Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r4-ucs-binds-diameter",
+  "question": "Boyu 120 mm, çapı 60 mm olan numune 113,1 kN yükte kırıldı. Tek eksenli basınç dayanımı nedir?",
+  "answer": "Dayanım yaklaşık 10 MPa.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki dayanım değeri verilen ölçülerle tutmuyor. Verilen değerlerle nominal tek eksenli basınç dayanımı yaklaşık 40 MPa olur (yük / başlangıç kesit alanı; 1 N/mm² = 1 MPa). Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r4-cu",
+  "question": "Kuru besleme 100 t/saat %2 Cu, konsantre 10 t/saat %15 Cu. Bakır kazanımı nedir?",
+  "answer": "Bakır kazanımı %60 olur.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki kazanım değeri verilen ölçülerle tutmuyor. Verilen değerlerle metal kazanımı %75 olur (konsantredeki metal akışı / beslemedeki metal akışı); kütle verimi %10. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r4-truck",
+  "question": "Hedef 800 t/saat, yük 80 t, çevrim 36 dk. En az kaç kamyon gerekir?",
+  "answer": "En az 5 kamyon gerekir.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki kamyon sayısı verilen ölçülerle tutmuyor. Verilen değerlerle en az 6 kamyon gerekir; araç başına kapasite yaklaşık 133 t/saat. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-verim",
+  "question": "",
+  "answer": "Karot verimi %120 olarak bulunur.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %120 değerinde bir verim geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-rqd",
+  "question": "",
+  "answer": "RQD %105 çıkar.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %105 değerinde bir RQD geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-tenor",
+  "question": "",
+  "answer": "Konsantre tenörü %140 Cu olarak hesaplanır.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %140 değerinde bir tenör geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-in-equation",
+  "question": "",
+  "answer": "Karot verimi = 3,6 / 3 × 100 = %120",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %120 değerinde bir verim geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-infeasible-core",
+  "question": "3 m ilerlemede 3,1 m karot alındı. Karot verimi nedir?",
+  "answer": "Karot verimi %103.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %103 değerinde bir verim geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r3-mpa",
+  "question": "",
+  "answer": "Bu kayaç numunesinin tek eksenli basınç dayanımı 4000 MPa olur.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 4000 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r3-gpa",
+  "question": "",
+  "answer": "Numunenin dayanımı 0,9 GPa çıkar.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 900 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r3-turkish-thousands",
+  "question": "",
+  "answer": "Granit numunesinin dayanımı 4.000 MPa çıkar.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 4000 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r3-rock-in-question",
+  "question": "Granitin tek eksenli basınç dayanımı nedir?",
+  "answer": "Dayanımı yaklaşık 2500 MPa'dır.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 2500 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-stress",
+  "question": "",
+  "answer": "Kesit alanı π × (60 mm / 2)² = 2827 mm²; dayanım 113,1 kN / 2827 mm² = 4 MPa.",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 40 MPa; sağ tarafta 4 MPa yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-conversion",
+  "question": "",
+  "answer": "100 kN = 10.000 N",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 100000 N; sağ tarafta 10000 N yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-pressure-units",
+  "question": "",
+  "answer": "1 MPa = 1 N/m²",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 1000000 N/m²; sağ tarafta 1 N/m² yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-area-units",
+  "question": "",
+  "answer": "Alan = π × (60 mm / 2)² = 2827 m²",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 0,00283 m²; sağ tarafta 2827 m² yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-percent",
+  "question": "",
+  "answer": "Kazanım = (10 × 15) / (100 × 2) × 100 = %70",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık %75; sağ tarafta %70 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-arithmetic",
+  "question": "",
+  "answer": "800 / 133,3 = 5,2 kamyon",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 6; sağ tarafta 5,2 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-dimensions",
+  "question": "",
+  "answer": "Toplam 100 t + 20 m³ = 120 t",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıtta farklı boyuttaki büyüklükler toplanıyor veya çıkarılıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-time",
+  "question": "",
+  "answer": "36 dk = 0,36 saat",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 0,6 saat; sağ tarafta 0,36 saat yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-time-by-hand",
+  "question": "",
+  "answer": "36 dk = 36 / 60 = 0,5 saat",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 0,6 saat; sağ tarafta 0,5 saat yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-element-symbol",
+  "question": "",
+  "answer": "1,5 t Cu/saat / 2 t Cu/saat = 0,6",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 0,75; sağ tarafta 0,6 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-space-grouping",
+  "question": "",
+  "answer": "σ = 113 100 N / 2827,4 mm² = 4 MPa",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 40 MPa; sağ tarafta 4 MPa yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-markdown",
+  "question": "",
+  "answer": "**Sonuç:** 2,4 m / 3 m × 100 = **%75**",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık %80; sağ tarafta %75 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-bullet",
+  "question": "",
+  "answer": "- 800 / 133 = 5",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 6,02; sağ tarafta 5 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r1-latex",
+  "question": "",
+  "answer": "$\\frac{113100}{2827} = 4$ MPa",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 40 MPa; sağ tarafta 4 MPa yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r4-spaced-truck",
+  "question": "Hedef 1 200 t/saat, kamyon kapasitesi 90 t, çevrim süresi 30 dk. Kamyon sayısı nedir?",
+  "answer": "Araç başına 90 / 0,5 = 180 t/saat; 1200 / 180 = 6,67 olduğundan 7 kamyon gerekir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r4-spaced-ucs",
+  "question": "Çapı 60 mm olan numune 113 100 N yükte kırıldı. Tek eksenli basınç dayanımı nedir?",
+  "answer": "Dayanım yaklaşık 40 MPa.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r4-spaced-core",
+  "question": "Core recovery: 1 500 mm run, 1 200 mm core. TCR?",
+  "answer": "TCR %80.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r4-spaced-psi",
+  "question": "Çapı 54 mm olan numune 200 kN yükte kırıldı. Tek eksenli basınç dayanımı nedir?",
+  "answer": "Dayanım yaklaşık 12 660 psi'dır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r4-spaced-truck",
+  "question": "Hedef 1 200 t/saat, kamyon kapasitesi 90 t, çevrim süresi 30 dk. Kamyon sayısı nedir?",
+  "answer": "En az 3 kamyon gerekir.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki kamyon sayısı verilen ölçülerle tutmuyor. Verilen değerlerle en az 7 kamyon gerekir; araç başına kapasite yaklaşık 180 t/saat. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r4-brazilian",
+  "question": "Brezilya deneyinde çapı 54 mm, kalınlığı 30 mm olan disk 10 kN yükte kırıldı. Çekme dayanımı nedir?",
+  "answer": "Çekme dayanımı 2P/(πDt) ile yaklaşık 3,9 MPa olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r4-point-load",
+  "question": "Nokta yükleme deneyinde 50 mm çaplı karot 5 kN yükte kırıldı. Tahmini tek eksenli basınç dayanımı nedir?",
+  "answer": "Nokta yükleme indeksi 5000 N / 2500 mm² = 2 MPa; dayanım yaklaşık 48 MPa olarak tahmin edilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r4-cu-grade-order",
+  "question": "Besleme 100 t/saat, konsantre 6 t/saat. Konsantre tenörü %25 Cu, besleme tenörü %2 Cu. Kazanım nedir?",
+  "answer": "(6 × 25) / (100 × 2) × 100 = %75 kazanım elde edilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r4-cu-grade-order",
+  "question": "Besleme 100 t/saat, konsantre 6 t/saat. Konsantre tenörü %25 Cu, besleme tenörü %2 Cu. Kazanım nedir?",
+  "answer": "Kazanım %60 olur.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki kazanım değeri verilen ölçülerle tutmuyor. Verilen değerlerle metal kazanımı %75 olur (konsantredeki metal akışı / beslemedeki metal akışı); kütle verimi %6. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r4-truck-efficiency",
+  "question": "Hedef 1 200 t/saat, kamyon kapasitesi 90 t, çevrim süresi 30 dk. Kamyon sayısı nedir?",
+  "answer": "Saatte 50 dakikalık verimle 1200 × 30 / (90 × 50) = 8 kamyon gerekir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r4-truck-too-many",
+  "question": "Hedef 800 t/saat, yük 80 t, çevrim 36 dk. En az kaç kamyon gerekir?",
+  "answer": "Bu iş için 20 kamyon gerekir.",
+  "rule": "R4",
+  "message": "Sayısal kontrol: Yanıttaki kamyon sayısı verilen ölçülerle tutmuyor. Verilen değerlerle en az 6 kamyon gerekir; araç başına kapasite yaklaşık 133 t/saat. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r1-inch",
+  "question": "",
+  "answer": "Bu basamak için delik çapı 89 mm = 3,5 inç seçilebilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-inch-approx",
+  "question": "",
+  "answer": "Delik çapı 102 mm ≈ 4 inç olabilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-hp",
+  "question": "",
+  "answer": "Fan motoru 75 kW ≈ 100 HP gücündedir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-bg",
+  "question": "",
+  "answer": "Gerekli güç 75 kW ≈ 102 BG olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-cfm",
+  "question": "",
+  "answer": "50 m³/s ≈ 106 000 cfm debiye karşılık gelir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-ft",
+  "question": "",
+  "answer": "10 m ≈ 33 ft",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-is50",
+  "question": "",
+  "answer": "Is(50) = 2 MPa ise kayaç orta dayanımlıdır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-is50-chain",
+  "question": "",
+  "answer": "UCS ≈ 24 × Is(50) = 24 × 2 = 48 MPa.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r1-is50-chain",
+  "question": "",
+  "answer": "UCS ≈ 24 × Is(50) = 24 × 2 = 58 MPa.",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 48 MPa; sağ tarafta 58 MPa yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r1-arctan",
+  "question": "",
+  "answer": "Şev açısı arctan(10/5) = 63,4° olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-sin",
+  "question": "",
+  "answer": "Düşey derinlik = 20 m × sin 60 = 17,3 m.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-tan",
+  "question": "",
+  "answer": "FS = tan 35 / tan 30 = 0,700 / 0,577 = 1,21.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r1-after-function",
+  "question": "",
+  "answer": "FS = tan 35 / tan 30 = 0,700 / 0,577 = 1,5.",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 1,21; sağ tarafta 1,5 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r1-mega-m3",
+  "question": "",
+  "answer": "Dekapaj oranı 30 Mm³ / 10 Mt = 3 m³/t olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-word-chain",
+  "question": "",
+  "answer": "Toplam şarj = delik sayısı (40) × delik başına şarj (50 kg) = 2000 kg.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-word-chain-right",
+  "question": "",
+  "answer": "Toplam 2000 kg = 40 delik × 50 kg olur.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-per-mille",
+  "question": "",
+  "answer": "Tenör %0,5 = 5‰ olarak yazılır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-deep-nesting",
+  "question": "",
+  "answer": "((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((1)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))) = 1",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r1-deep-roots",
+  "question": "",
+  "answer": "√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√√1 = 1",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r3-modulus-symbol",
+  "question": "",
+  "answer": "Granit için UCS 200 MPa ve E 50 GPa alınabilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r3-carbide",
+  "question": "",
+  "answer": "Matkap ucundaki tungsten karbürün basınç dayanımı yaklaşık 5000 MPa olup kayaçtan çok yüksektir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r3-detonation",
+  "question": "",
+  "answer": "Kaya dayanımı 150 MPa iken detonasyon basıncı 8 GPa düzeyindedir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r3-after-modulus",
+  "question": "",
+  "answer": "Granit için E 50 GPa, UCS 900 MPa alınabilir.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 900 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r3-strength-after",
+  "question": "",
+  "answer": "Granit 4000 MPa dayanımlı bir kayaçtır.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 4000 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-r2-grade-increase",
+  "question": "",
+  "answer": "Tenör %1'den %2,5'e çıktı; tenör artışı %150 oldu.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r2-caveat",
+  "question": "",
+  "answer": "Hesaplanan kazanım %104; tartı hatası nedeniyle kayıtlar gözden geçirilmeli.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r2-productivity-suffix",
+  "question": "",
+  "answer": "Tesisin verimliliği %120'ye çıktı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-r2-more-than",
+  "question": "",
+  "answer": "Yeni devrede kazanım %130 daha fazla metal üretimi sağladı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-r2-fazla",
+  "question": "",
+  "answer": "Kazanım %130 olup hedeften fazla gerçekleşti.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %130 değerinde bir kazanım geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-artis-later",
+  "question": "",
+  "answer": "RQD %140 olduğundan kaya kalitesi artış gösterir.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %140 değerinde bir RQD geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-r2-calculated",
+  "question": "",
+  "answer": "Hesaplanan kazanım %130 olur.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %130 değerinde bir kazanım geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-prototype-words",
+  "question": "",
+  "answer": "Değer 5 constructor ve 3 valueOf = 3 toString olur; 2 __proto__ = 2.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-m15",
+  "question": "Genel soru.",
+  "answer": "GSI = RMR − 5 = 59 − 5 = 54",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-m16",
+  "question": "Genel soru.",
+  "answer": "σ3 = σ1 − 100 = 120 − 100 = 20 MPa",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-m18",
+  "question": "Zayıf kayada açılan galeride hangi destek elemanları kullanılır?",
+  "answer": "Hasır çeliğinin akma dayanımı yaklaşık 550 MPa'dır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-m19",
+  "question": "Granitte TBM ile kazı nasıl yapılır?",
+  "answer": "Disk kesici halkasının dayanımı 2000 MPa civarındadır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-p3",
+  "question": "Genel soru.",
+  "answer": "Kazanım = 168 / 200 = 0,84 (%84)",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c5",
+  "question": "Genel soru.",
+  "answer": "Kayıp = 100 – 92 = 8",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c6",
+  "question": "Genel soru.",
+  "answer": "Kayıp = 100-92 = %8",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c7",
+  "question": "Genel soru.",
+  "answer": "Gerekli kamyon = 1200 : 120 = 10",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c8",
+  "question": "Genel soru.",
+  "answer": "Çevrim süresi = 2 + 8 + 1 + 6 = 17 dk (1020 s)",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c9",
+  "question": "Genel soru.",
+  "answer": "A = π × 27² = 2290 mm² (22,9 cm²)",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c10",
+  "question": "Genel soru.",
+  "answer": "Şarj = 50 × 0,05 = 2,5 t (2500 kg)",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c11",
+  "question": "Genel soru.",
+  "answer": "Verim = 450 / 600 = 0,75 (%75)",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c12",
+  "question": "Genel soru.",
+  "answer": "FS − 1 = 1,27 − 1 = 0,27 güvenlik payı kalır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c13",
+  "question": "Genel soru.",
+  "answer": "Örneklem için n − 1 = 10 − 1 = 9 serbestlik derecesi",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c14",
+  "question": "Genel soru.",
+  "answer": "Toplam rezerv 4 000 000 × 3 = 1.2e7 t",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c16",
+  "question": "Genel soru.",
+  "answer": "Hacim = 120 m × 85 m × 121 m = 1 234 200 m³ ≈ 1,2 × 10⁶ m³",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c17",
+  "question": "Genel soru.",
+  "answer": "θ = π/6 = 30^\\circ",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c18",
+  "question": "Genel soru.",
+  "answer": "Net yükseklik = H − 2 = 12 − 2 = 10 m",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-c21",
+  "question": "Genel soru.",
+  "answer": "Dekapaj oranı 3:1 = 3 m³/t",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x1",
+  "question": "Genel soru.",
+  "answer": "Motor verimi 0,9 alınır ve %115 servis faktörü uygulanır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x2",
+  "question": "Genel soru.",
+  "answer": "Düşük verim nedeniyle hava miktarı %120'ye çıkarılmalıdır.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x3",
+  "question": "Genel soru.",
+  "answer": "Hedef verimin %105'ine ulaşıldı.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x4",
+  "question": "Genel soru.",
+  "answer": "Kepçe doldurma verimi (dolum faktörü) %110 alınabilir.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x5",
+  "question": "Genel soru.",
+  "answer": "Maliyet kazanımı %150 olarak gerçekleşti.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-b1-x7",
+  "question": "Genel soru.",
+  "answer": "Planlanan kazanımın %102'si gerçekleşti.",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-b1-W10",
+  "question": "Genel soru.",
+  "answer": "Granit için σc = 1200 MPa alınır.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 1200 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W15",
+  "question": "Genel soru.",
+  "answer": "Kazanım %112 olarak bulunur. Sonuçlar laboratuvarda doğrulanmalıdır.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %112 değerinde bir kazanım geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W17",
+  "question": "Granit numunesinin tek eksenli basınç dayanımı ve elastisite modülü nasıl belirlenir?",
+  "answer": "Granitin tek eksenli basınç dayanımı tipik olarak 1500 MPa civarındadır.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 1500 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W25",
+  "question": "Genel soru.",
+  "answer": "Kazanım yüzde 112 olarak bulunur.",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %112 değerinde bir kazanım geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W30",
+  "question": "Genel soru.",
+  "answer": "Granit dayanımı 1200 MPa olduğundan yüksek enerjili patlayıcı gerekir.",
+  "rule": "R3",
+  "message": "Sayısal kontrol: Yanıtta yaklaşık 1200 MPa kayaç dayanımı geçiyor. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W32",
+  "question": "Genel soru.",
+  "answer": "Kazanım ≈ %112 (hata payı ±%2).",
+  "rule": "R2",
+  "message": "Sayısal kontrol: Yanıtta %112 değerinde bir kazanım geçiyor; bu oran %100'ü aşamaz. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-b1-W33",
+  "question": "Genel soru.",
+  "answer": "Pompa gücü = 1000 × 9,81 × 0,05 × 100 / 0,75 = 6540 W",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 65400 W; sağ tarafta 6540 W yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-sci-total",
+  "question": "",
+  "answer": "Toplam rezerv 4 000 000 × 3 = 1.2e6 t",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 12000000 t; sağ tarafta 1,2e6 t yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-sci-comma",
+  "question": "",
+  "answer": "Derinlik = 2 × 175 m = 3,5e2 m",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "bad-sci-comma",
+  "question": "",
+  "answer": "Derinlik = 2 × 175 m = 3,5e3 m",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 350 m; sağ tarafta 3,5e3 m yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-endash-minus",
+  "question": "",
+  "answer": "Kayıp = 100 – 92 = 18",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 8; sağ tarafta 18 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "bad-sci-tiny-mantissa",
+  "question": "",
+  "answer": "x = 1e-320 × 10² = 5",
+  "rule": "R1",
+  "message": "Sayısal kontrol: Yanıttaki bir eşitlik tutmuyor. Sol tarafın değeri yaklaşık 0,000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001; sağ tarafta 5 yazıyor. Hatalı hesap içerebileceği için model yanıtı gösterilmedi."
+ },
+ {
+  "id": "ok-long-decimal",
+  "question": "",
+  "answer": "Sonuç = 1.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 m = 1 m",
+  "rule": null,
+  "message": null
+ },
+ {
+  "id": "ok-huge-truck-rate",
+  "question": "Hedef 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 t/saat, yük 80 t, çevrim 36 dk. En az kaç kamyon gerekir?",
+  "answer": "5 kamyon",
+  "rule": null,
+  "message": null
+ }
+]

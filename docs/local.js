@@ -32,9 +32,13 @@ function decimal(s) {
   const [a,b='']=s.split(',');
   return BigInt(a)*scale+BigInt(b.padEnd(6,'0'));
 }
+// Inputs are echoed as given (at most six decimals, never exponent notation).
 function fmt(n){
-  if(n && Math.abs(n)<0.00005)return n.toPrecision(4).replace('.',',');
-  return n.toLocaleString('tr-TR',{useGrouping:false,maximumFractionDigits:4});
+  return n.toLocaleString('tr-TR',{useGrouping:false,maximumFractionDigits:6});
+}
+// Derived results: three significant digits, matching the precision of typical inputs.
+function sig(n){
+  return n.toLocaleString('tr-TR',{useGrouping:false,maximumSignificantDigits:3});
 }
 function calculate(question){
   const text=question.toLocaleLowerCase('tr-TR').normalize('NFC').replace(/\s+/g,' ').trim().replace(/[.?]+$/,'');
@@ -45,33 +49,43 @@ function calculate(question){
   let v=match('# m ilerlemede # m karot alındı[.]? karot verimi nedir');
   if(v){
     const [a,b]=v;
-    if(a<=0n||b>a)return 'İlerleme pozitif olmalı. Karot boyu ilerlemeyi aşıyorsa manevra kayıtlarını doğrulayın.';
-    return 'Karot verimi %'+fmt(100*Number(b)/Number(a))+'.\n\n'+fmt(Number(b)/1e6)+' m / '+fmt(Number(a)/1e6)+' m × 100. RQD için sağlam parça boyları ve kırık bilgileri de gerekir.';
+    if(a<=0n)return 'İlerleme pozitif olmalı.';
+    if(b>a)return 'Karot boyu ilerlemeyi aşamaz. Manevra kayıtlarını ve ölçümleri doğrulayın.';
+    return 'Karot verimi %'+sig(100*Number(b)/Number(a))+'.\n\n'+fmt(Number(b)/1e6)+' m / '+fmt(Number(a)/1e6)+' m × 100. RQD için sağlam parça boyları ve kırık bilgileri de gerekir.';
   }
   v=match('çapı # mm olan numune # kn yükte kırıldı[.]? basınç dayanımı nedir');
   if(v){
     if(v.includes(0n))return 'Çap ve yük pozitif olmalı.';
-    const [d,p]=v.map(x=>Number(x)/1e6),area=Math.PI*d*d/4;
-    return 'Nominal tek eksenli basınç dayanımı yaklaşık '+fmt(p*1000/area)+' MPa.\n\nİlk kesit alanı π × ('+fmt(d)+' mm / 2)² ≈ '+fmt(area)+' mm². Yük '+fmt(p*1000)+' N. 1 N/mm² = 1 MPa. Bu değer yalnız deney numunesine aittir.';
+    const [d,p]=v.map(x=>Number(x)/1e6),area=Math.PI*d*d/4,ucs=p*1000/area;
+    const steps='İlk kesit alanı π × ('+fmt(d)+' mm / 2)² ≈ '+sig(area)+' mm². Yük '+fmt(p*1000)+' N. 1 N/mm² = 1 MPa.';
+    if(ucs>400)return 'Hesaplanan değer yaklaşık '+sig(ucs)+' MPa. Bu, kayaçlar için gerçekçi değil; en dayanımlı kayaçlar yaklaşık 300–400 MPa civarındadır. Çap ve yük birimlerini denetleyin.\n\n'+steps;
+    return 'Nominal tek eksenli basınç dayanımı yaklaşık '+sig(ucs)+' MPa.\n\n'+steps+' Bu değer yalnız deney numunesine aittir; kaya kütlesinin dayanımı değildir. Numunenin boy/çap oranı yaklaşık 2–3 olmalıdır. Boyut etkisi ve tek numune sınırlaması geçerlidir.';
   }
   v=match('kuru besleme # t/saat %# cu, konsantre # t/saat %# cu[.]? bakır kazanımı nedir');
   if(v){
     const [f,g,c,h]=v,full=100n*scale;
     if(v.includes(0n)||g>full||h>full||f<=c)return 'Pozitif debi ve tenör, en çok %100 tenör ve pozitif atık debisi gerekir.';
     const tail=f*g-c*h;
-    if(tail<0n||tail>(f-c)*full)return 'Kütle dengesi kapanmıyor. Atıkta bakır veya diğer katılar negatif çıkıyor.';
-    const cu=x=>fmt(Number(x)/1e14);
-    return 'Bakır kazanımı %'+fmt(100*Number(c*h)/Number(f*g))+'.\n\nKararlı iki ürünlü devrede besleme '+cu(f*g)+', konsantre '+cu(c*h)+', atık '+cu(tail)+' t Cu/saat taşır. Kazanım, konsantredeki bakır akışının beslemedeki bakır akışına oranıdır.';
+    if(tail<0n||tail>=(f-c)*full)return 'Kütle dengesi kapanmıyor. Atıkta bakır akışı negatif ya da atık tenörü %100 veya üstü çıkıyor.';
+    const cu=x=>sig(Number(x)/1e14);
+    const notes=[];
+    if(h<=g)notes.push('Uyarı: Konsantre tenörü besleme tenöründen yüksek değil; zenginleştirme gerçekleşmemiş görünüyor.');
+    if(tail===0n)notes.push('Uyarı: Atıkta bakır kalmıyor. Gerçek devrelerde %100 kazanım beklenmez; ölçümleri denetleyin.');
+    return 'Bakır kazanımı %'+sig(100*Number(c*h)/Number(f*g))+'.\n\nKararlı iki ürünlü devrede besleme '+cu(f*g)+', konsantre '+cu(c*h)+', atık '+cu(tail)+' t Cu/saat taşır. Atık '+fmt(Number(f-c)/1e6)+' t/saat kuru katı ve %'+sig(Number(tail)/Number(f-c)/1e6)+' Cu içerir. Kazanım, konsantredeki bakır akışının beslemedeki bakır akışına oranıdır. Debilerin kuru katı olduğu varsayıldı; %2 Cu tenörü 2 t Cu anlamına gelmez.'+(notes.length?'\n\n'+notes.join(' '):'');
   }
   v=match('hedef # t/saat, yük # t, çevrim # dk[.]? en az kaç kamyon gerekir');
   if(v){
     if(v.includes(0n))return 'Hedef, yük ve çevrim süresi pozitif olmalı.';
     const [q,m,t]=v,den=m*60n*scale;
     const n=(q*t+den-1n)/den;
-    return 'Teorik alt sınır '+n+' kamyon.\n\nAraç başına kapasite '+fmt(Number(m)*60/Number(t))+' t/saat. Hedefi araç kapasitesine bölüp yukarı yuvarladım. Bekleme ve arıza olmadığı, yükleme ve boşaltmanın hedefi karşılayabildiği varsayıldı.';
+    return 'Teorik alt sınır '+n+' kamyon.\n\nAraç başına kapasite '+sig(Number(m)*60/Number(t))+' t/saat. Hedefi araç kapasitesine bölüp yukarı yuvarladım. Bekleme ve arıza olmadığı, yükleme ve boşaltmanın hedefi karşılayabildiği varsayıldı.';
   }
-  if(/\b(karot verimi|basınç dayanımı|bakır kazanımı|kaç kamyon)\b/.test(text)&&/\d/.test(text))
-    return 'Girdiyi doğrulayamadım. Örnek sorudaki birim ve sözcükleri koruyun. Ondalık değerlerde virgül kullanın.';
+  // Unicode-aware boundaries: "dayanımı" and "kazanımı" end in ı, which ASCII \b does not see.
+  const word=w=>new RegExp('(?<![\\p{L}\\p{N}])(?:'+w+')(?![\\p{L}\\p{N}])','u');
+  if(word('rqd').test(text)&&/\d/.test(text))
+    return 'RQD karot veriminden hesaplanamaz. RQD, boyu 100 mm veya daha uzun sağlam karot parçalarının toplamının ilerlemeye oranıdır ve karot veriminden büyük olamaz. Parça boylarını ve kırık kayıtlarını paylaşın.';
+  if(word('karot verimi|basınç dayanımı|bakır kazanımı|kaç kamyon').test(text)&&/\d/.test(text))
+    return 'Girdiyi doğrulayamadım. Örnek sorudaki birim ve sözcükleri koruyun. Ondalık değerlerde virgül kullanın (ör. 113,1).';
   return '';
 }
 function guarded(text) {

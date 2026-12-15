@@ -25,6 +25,8 @@
 
 İsteğe bağlı model yükleyici, kullanıcının yetkili [Bilge-9B-base](https://huggingface.co/BILGEM-AI/Bilge-9B-base) kopyasından dönüştürdüğü tek parça GGUF dosyasını açar. Taban model TÜBİTAK BİLGEM tarafından geliştirilmiştir. Kürşat Kılıç’ın yaptığı ince ayar ayrı bir araştırma pilotudur. Bu depoda model ağırlıkları yoktur. Uygulama hangi bileşenin yanıt verdiğini gösterir.
 
+Model yanıtı gösterilmeden önce sayısal olarak denetlenir. Yanıttaki eşitlikler birimleriyle yeniden hesaplanır. Dört hesap türünde sonuç sorudaki ölçülerden ayrıca bulunur: karot verimi, tek eksenli basınç dayanımı, iki ürünlü metal kazanımı ve kamyon sayısı. %100’ü aşan verim, kazanım, tenör veya RQD ile kayaç dayanımı olarak verilen 500 MPa üstü değerler de çelişki sayılır. Çelişki bulunursa model yanıtı gösterilmez; yerine “Sayısal kontrol” etiketli bir açıklama gelir. Denetim yalnız tanıdığı birimleri ve yazımları değerlendirir. İnç, HP gibi birimler, trigonometrik fonksiyonlar, aralıklar (150–250) veya oranlar (3:1) içeren eşitlikleri atlar. Bu nedenle hatalı bir yanıtı kaçırabilir, nadiren doğru bir yanıtı da gizleyebilir. Yalnız sayıların tutarlılığına bakar; açıklamanın doğru olduğunu garanti etmez.
+
 **Deneysel durum** — Küçük bir Qwen3 deneme modeliyle Intel WebGPU üzerinde çıkarım çalıştırıldı. Tam 9B modelinin tarayıcıdaki hız, bellek ve doğruluk ölçümleri eksik. Pilotun sekiz genel yanıtı da tüm ölçütleri karşılayamadı. İki havalandırma yanıtında da dayanaksız sayı görüldü. Saha kararı veya güvenlik onayı için kullanmayın.
 
 Soru ve model dosyaları tarayıcıdan bir çıkarım servisine gönderilmez. Geçmiş sekme belleğinde tutulur. Her soru tek başına işlenir. Geri bildirim düğmesi e-posta taslağı açar ve konuşma metnini eklemez. Gizli saha verisi girmeyin.
@@ -32,6 +34,8 @@ Soru ve model dosyaları tarayıcıdan bir çıkarım servisine gönderilmez. Ge
 ## Yerel çalıştırma
 
 Python 3 kurulu bir bilgisayarda depo kökünden `python -m http.server 8000 --bind 127.0.0.1 --directory docs` komutunu çalıştırın. Ardından [yerel sayfayı](http://127.0.0.1:8000/) açın. Derleme veya API anahtarı gerekmez.
+
+Hesap ve sayısal kontrol testleri için Node.js 18 veya üstüyle depo kökünde `node --test tests/local.test.cjs tests/answer_check.test.cjs` komutunu çalıştırın.
 
 ## Lisanslar
 
