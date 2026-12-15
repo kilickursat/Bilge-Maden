@@ -1,19 +1,24 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="./atlas.svg" type="image/svg+xml"><title>WebGPU kurulum kılavuzu · Maden Atlası</title>
-<style>body{max-width:720px;margin:4vh auto;padding:0 20px 50px;color:#123c36;background:#fcfcf8;font:17px/1.6 "Segoe UI",sans-serif}h1,h2{font-family:Georgia,serif;line-height:1.2}a{color:#90521a}pre{font-size:14px;white-space:pre-wrap;padding:18px;background:#edf3ee}code{overflow-wrap:anywhere}</style></head>
+<style>body{max-width:720px;margin:4vh auto;padding:0 20px 50px;color:#123c36;background:#fcfcf8;font:17px/1.6 "Segoe UI",sans-serif}h1,h2{font-family:Georgia,serif;line-height:1.2}a{color:#90521a}pre{font-size:14px;white-space:pre-wrap;padding:18px;background:#edf3ee}code{overflow-wrap:anywhere}table{border-collapse:collapse;font-size:15px}td,th{border-bottom:1px solid #dce4df;padding:6px 10px 6px 0;text-align:left;vertical-align:top}</style></head>
 <body><a href="./">← Maden Atlası</a>
-<h1>WebGPU ile model açma</h1>
-<p>Hazır dört hesap için model gerekmez. Serbest soru sormak için kendi cihazınızda bir GGUF taban modeline ihtiyacınız var. Bu sayfa ağırlık indirmez veya sizden erişim anahtarı istemez.</p>
-<h2>1. Taban dosyanızı hazırlayın</h2>
-<p><a href="https://huggingface.co/BILGEM-AI/Bilge-9B-base">Bilge-9B-base</a> erişim ve <a href="https://bilge.gov.tr/license">lisans koşullarını</a> inceleyin. Yalnızca erişim yetkiniz olan dosyaları kullanın. Deneysel çalışmanın sabit sürümü <code>80a1afcddd45b33cebad7924d3233316d33dde88</code>.</p>
-<p>Önceden dönüştürülmüş bir dosyanız varsa ikinci adıma geçin. Geliştiriciler için aşağıdaki örnek, <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> kaynak dizininde, Python dönüştürme bağımlılıkları ve llama-quantize kurulu olduğunda kullanılabilir. Yetkili kopyanın tüm dosyalarının Bilge-9B-base klasöründe olması gerekir.</p>
-<pre>python convert_hf_to_gguf.py ./Bilge-9B-base --model-name Bilge-9B-base --outtype bf16 --outfile base-bf16.gguf
-llama-quantize base-bf16.gguf base-q4.gguf Q4_K_M</pre>
-<p>Bu dönüşüm tarifi tam Bilge modeli üzerinde doğrulanmadı. Tokenleştirici veya mimari tanınmazsa işlemi durdurun. Başka bir modelin tokenleştiricisini kullanmayın. Dosya adı ve model üst verisi köken kanıtı değildir.</p>
-<h2>2. Tarayıcıda açın</h2>
-<p>Güncel bir masaüstü Chrome veya Edge tarayıcısında <strong>WebGPU modeli</strong> düğmesine basın. Tek parça GGUF dosyasını seçin. İsteğe bağlı adaptör alanı yalnızca özel araştırma pilotunun doğrulanan GGUF biçimini kabul eder. Kullanılabilir bir adaptörünüz yoksa boş bırakın. <strong>Modeli yükle</strong> düğmesine basın.</p>
-<p>9 milyar parametreyi yalnızca 4 bit ile temsil etmek bile yaklaşık 4,5 GB alan gerektirir. Niceleme tabloları, ara sonuçlar ve bağlam ek bellek kullanır. Bu alt sınır çalışacağına dair garanti vermez. Bellek yetersizse yerel hesapları kullanın.</p>
-<h2>3. Çıktıyı değerlendirin</h2>
-<p>WebGPU yanıtları deneyseldir. Model bir ölçümü veya kaynağı uydurabilir. Türkçe ve kimlik denetimleri tüm hataları yakalayamaz. Sonuçları saha kararlarında kullanmayın. Modeli kapatmak için aynı menüden <strong>Modeli kapat</strong> seçeneğini kullanın.</p>
-<a href="https://bilge.gov.tr/license">Bilge ile geliştirilmiştir</a> · Bağımsız çalışma</body></html>
+<h1>Maden Atlası v1’i tarayıcıda açma</h1>
+<p>Hazır dört hesap için model gerekmez. Serbest soru sormak için Maden Atlası v1 dil modelini açın. Model tarayıcınızda WebGPU ile çalışır. Sorularınız ve yanıtlar bir sunucuya gönderilmez. Bu sayfa sizden erişim anahtarı istemez.</p>
+<h2>1. Gereksinimler</h2>
+<p>Güncel bir masaüstü Chrome veya Edge tarayıcısı gerekir. Ayrık bir GPU veya en az 16 GB RAM önerilir. Tarayıcının yaklaşık 6 GB boş depolama alanı kullanabilmesi gerekir. Telefonlarda ve eski tümleşik GPU’larda model belleğe sığmayabilir.</p>
+<h2>2. Hugging Face’ten indirin</h2>
+<p>Sol menüdeki <strong>WebGPU modeli</strong> düğmesine, ardından <strong>Hugging Face’ten indir ve aç</strong> düğmesine basın. Tarayıcı şu iki dosyayı sabit sürümlerinden indirir:</p>
+<table>
+<tr><th>Dosya</th><th>Boyut</th></tr>
+<tr><td><a href="https://huggingface.co/OrkhonAI/Orkhon-Bilge-9B-base-GGUF/blob/1d401ad369f8e29086590246c175fc41a1d8557f/Orkhon-Bilge-9B-base-Q4_K_M.gguf">Orkhon-Bilge-9B-base-Q4_K_M.gguf</a>, nicemlenmiş taban model</td><td>5,53 GB</td></tr>
+<tr><td><a href="https://huggingface.co/TUSTResearcher/Maden-Atlasi-WebGPU">maden-atlasi-v1-lora-f32.gguf</a>, Maden Atlası v1 ince ayarı</td><td>189 MB</td></tr>
+</table>
+<p>Dosyalar tarayıcının bu siteye ayrılmış özel depolama alanında kalır. Sonraki açılışlarda yeniden indirilmez. İndirme yarıda kalırsa, aynı düğmeye yeniden bastığınızda kaldığı yerden sürer. Uygulama taban dosyanın boyutunu ve başlık özetini, LoRA dosyasının boyutunu ve SHA-256 özetini denetler. Yer açmak için <strong>İndirilenleri sil</strong> düğmesini kullanın.</p>
+<h2>3. Dosyaları bilgisayardan açın</h2>
+<p>İki dosya bilgisayarınızda zaten varsa <strong>Dosyaları bilgisayardan aç</strong> bölümünü kullanın. Taban dosya olarak yukarıdaki Q4_K_M dosyasının aynısını seçin. Bilge tokenleştiricisi bu dosyaya göre doğrulandığı için başka GGUF dosyaları kabul edilmez. LoRA alanını boş bırakırsanız yalnız taban model açılır.</p>
+<h2>4. Ne beklemelisiniz?</h2>
+<p>Model, Intel UHD tümleşik GPU’lu ve 16 GB RAM’li bir dizüstü bilgisayarda ölçüldü. Yerel dosyadan yükleme 31 saniye sürdü. Yanıt üretimi saniyede yaklaşık 1,4 ile 2,6 token arasındaydı. Kısa bir yanıt 20 ile 30 saniye sürebilir. Ayrık GPU’larda daha hızlı olması beklenir, ancak bu henüz ölçülmedi.</p>
+<p>Maden Atlası v1 deneyseldir. 28 soruluk karşılaştırmada taban model 1 soruya, v1 ise 19 soruya Türkçe yanıt verdi. Mühendislik doğruluğu ise doğrulanmadı. Model yanlış bilgi verebilir, hesapları yarıda kesebilir, bir ölçümü veya kaynağı uydurabilir. Uygulamanın Türkçe, kimlik ve sayısal kontrolleri tüm hataları yakalayamaz. Sonuçları saha kararlarında kullanmayın. Modeli kapatmak için aynı menüdeki <strong>Modeli kapat</strong> düğmesini kullanın.</p>
+<p>Model ağırlıkları ve ayrıntılar için <a href="https://huggingface.co/TUSTResearcher/Maden-Atlasi">model kartına</a> bakın.</p>
+<a href="https://bilge.gov.tr/license">Bilge ile geliştirilmiştir</a> · Bağımsız çalışma · TÜBİTAK BİLGEM onayı taşımaz</body></html>

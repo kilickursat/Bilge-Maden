@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maden Atlası | Türkçe maden mühendisliği ve WebGPU sohbeti</title>
-<meta name="description" content="Karot verimi, basınç dayanımı, bakır kazanımı ve kamyon sayısını tarayıcıda hesaplayın. Kendi Bilge-9B-base GGUF dosyanızla WebGPU sohbetini deneyin.">
+<meta name="description" content="Maden Atlası v1 dil modeliyle tarayıcıda Türkçe maden mühendisliği sohbeti. Karot verimi, basınç dayanımı, bakır kazanımı ve kamyon sayısını da hesaplayın.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="Maden Atlası · Türkçe maden mühendisliği">
-<meta property="og:description" content="Dört mühendislik hesabını tarayıcınızda deneyin veya kendi GGUF modelinizle WebGPU sohbetini açın.">
+<meta property="og:description" content="Maden Atlası v1 dil modelini WebGPU ile tarayıcınızda çalıştırın veya dört mühendislik hesabını deneyin.">
 <meta property="og:url" content="https://kilickursat.github.io/Bilge-Maden/">
 <meta property="og:image" content="https://kilickursat.github.io/Bilge-Maden/paylasim.png">
 <meta property="og:image:width" content="1200">
@@ -16,7 +16,7 @@
 <meta property="og:image:alt" content="Maden Atlası ve çizgilerle gösterilen şematik bir açık ocak">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self' blob: https://huggingface.co https://*.huggingface.co https://*.hf.co; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
 <script src="./local.js" defer></script>
 <script src="./check.js" defer></script>
 <script src="./engine.js" defer></script>
@@ -74,7 +74,7 @@
 <g fill="#df9854"><path d="M190 62h24v12h-18Zm24 4h8l5 7v4h-30m20-11v7h9"/><circle cx="202" cy="77" r="4"/><circle cx="220" cy="77" r="4"/></g>
 </svg>
 <h1>Bugün neyi hesaplayalım?</h1>
-<p>Bir örneğin değerlerini değiştirin veya <button id="openInline">WebGPU modeli açın</button>.</p>
+<p>Bir örneğin değerlerini değiştirin veya <button id="openInline">Maden Atlası v1 dil modelini açın</button>.</p>
 <div id="examples"></div>
 </div>
 <div id="messages" role="log" aria-live="polite"></div>
@@ -100,11 +100,15 @@
 </dialog>
 <dialog id="gpu" aria-labelledby="gpuTitle">
 <form method="dialog" class="dialogTitle"><h3 id="gpuTitle">WebGPU ile sohbet</h3><button class="close" aria-label="Kapat" autofocus>×</button></form>
-<p>Yetkili bir <a href="https://huggingface.co/BILGEM-AI/Bilge-9B-base" target="_blank" rel="noopener">Bilge-9B-base</a> kopyasından dönüştürdüğünüz tek parça GGUF dosyasını seçin. Dosyalar cihazınızda kalır.</p>
-<p>Deneysel sürüm. Model ağırlıkları dahil değildir. Tam model bu tarayıcıda doğrulanmadı. Saha kararı için kullanmayın.</p>
-<label>Taban model · GGUF<input id="weights" type="file" accept=".gguf"></label>
-<label>Pilot LoRA · isteğe bağlı GGUF<input id="adapter" type="file" accept=".gguf"></label>
+<p><a href="https://huggingface.co/TUSTResearcher/Maden-Atlasi-WebGPU" target="_blank" rel="noopener">Maden Atlası v1</a>, <a href="https://huggingface.co/BILGEM-AI/Bilge-9B-base" target="_blank" rel="noopener">Bilge-9B-base</a> üzerine eğitilen deneysel bir LoRA modelidir. Model tarayıcınızda WebGPU ile çalışır. Sorularınız cihazınızdan çıkmaz.</p>
+<p>İlk açılışta Hugging Face’ten yaklaşık 5,7 GB indirilir ve tarayıcıda saklanır. Ayrık GPU veya en az 16 GB RAM önerilir. Yanıtlar hatalı olabilir. Saha kararı için kullanmayın.</p>
+<div class="controls"><button id="downloadGPU" disabled>Hugging Face’ten indir ve aç</button><button id="clearGPU" class="quiet">İndirilenleri sil</button></div>
+<details><summary>Dosyaları bilgisayardan aç</summary>
+<label>Taban model · Orkhon-Bilge-9B-base-Q4_K_M.gguf<input id="weights" type="file" accept=".gguf"></label>
+<label>Maden Atlası v1 LoRA · isteğe bağlı<input id="adapter" type="file" accept=".gguf"></label>
+<button id="startGPU" disabled>Dosyalardan yükle</button>
+</details>
 <p role="status" id="gpuStatus">WebGPU desteği denetleniyor…</p>
-<div class="controls"><button id="startGPU" disabled>Modeli yükle</button><button id="stopGPU" hidden>Modeli kapat</button><a href="./kilavuz.html" target="_blank" rel="noopener">Kurulum kılavuzu ↗</a></div>
+<div class="controls"><button id="stopGPU" hidden>Modeli kapat</button><a href="./kilavuz.html" target="_blank" rel="noopener">Kurulum kılavuzu ↗</a></div>
 </dialog>
 </body></html>
